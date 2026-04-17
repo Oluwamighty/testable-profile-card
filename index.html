@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Card</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<article data-testid="test-profile-card" class="card">
+
+  <figure>
+    <img 
+      src="profile-image.jpg"
+      alt="Portrait of the user"
+      data-testid="test-user-avatar"
+    />
+    <figcaption>Profile Photo</figcaption>
+  </figure>
+
+  <div class="content">
+
+    <header>
+      <h2 data-testid="test-user-name">Olawale Ojo</h2>
+    </header>
+
+    <p data-testid="test-user-bio">
+      Frontend developer passionate about building accessible and user-friendly web applications.
+    </p>
+
+    <p data-testid="test-user-time" id="time" aria-live="polite"></p>
+
+    <nav data-testid="test-user-social-links">
+      <ul>
+        <li>
+          <a href="https://twitter.com" target="_blank" rel="noopener noreferrer"
+             data-testid="test-user-social-twitter">
+            Twitter
+          </a>
+        </li>
+        <li>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer"
+             data-testid="test-user-social-linkedin">
+            LinkedIn
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer"
+             data-testid="test-user-social-github">
+            GitHub
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <section class="hobbies">
+      <h3>Hobbies</h3>
+      <ul data-testid="test-user-hobbies">
+        <li>Coding</li>
+        <li>Reading</li>
+        <li>Gaming</li>
+      </ul>
+    </section>
+
+    <section class="dislikes">
+      <h3>Dislikes</h3>
+      <ul data-testid="test-user-dislikes">
+        <li>Procrastination</li>
+        <li>Slow internet</li>
+        <li>Bad UI</li>
+      </ul>
+    </section>
+
+  </div>
+</article>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+:root {
+  --bg: #0f172a;
+  --card: #ffffff;
+  --text: #1e293b;
+  --muted: #64748b;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.card {
+  background: var(--card);
+  border-radius: 16px;
+  padding: 16px;
+  max-width: 800px;
+  width: 100%;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+figure {
+  margin: 0;
+  flex: 1 1 150px;
+}
+
+img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.content {
+    flex: 2 1 300px;
+}
+
+h2 {
+  margin: 0;
+}
+
+p {
+  color: var(--muted);
+}
+
+nav ul {
+  display: flex;
+  gap: 10px;
+  padding: 0;
+  list-style: none;
+}
+.hobbies, .dislikes{
+    background-color: #b5c1d2;
+    padding: 10px;
+}
+.dislikes{
+    background-color: var(--muted);
+    color: var(--card);
+    margin-top: 10px;
+}
+a {
+  text-decoration: none;
+  color: blue;
+}
+
+a:focus {
+  outline: 2px solid black;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .card {
+    flex-direction: column;
+  }
+}
